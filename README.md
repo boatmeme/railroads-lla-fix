@@ -1,5 +1,7 @@
 # Sid Meier's Railroads! — 4 GB crash fix
 
+> **👉 [Download the latest release here](https://github.com/boatmeme/railroads-lla-fix/releases/latest)** — grab `Railroads-Crash-Fix.zip`, unzip it, and double-click `Run-Patcher.bat`. (Details below.)
+
 Sid Meier's Railroads! is a 32-bit game from 2006. On 64-bit Windows it is
 capped at **2 GB of RAM**, and once it hits that ceiling it crashes — often
 every few minutes. The fix is to flip a single flag in the game program
